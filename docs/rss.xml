@@ -1,5 +1,47 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>林君浩</title><link>https://lin017835-pixel.github.io/lin017835.github.io</link><description>个人博客</description><copyright>林君浩</copyright><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://avatars.githubusercontent.com/u/358701160?v=4&amp;size=64</url><title>avatar</title><link>https://lin017835-pixel.github.io/lin017835.github.io</link></image><lastBuildDate>Mon, 23 Nov 2026 06:18:00 +0000</lastBuildDate><managingEditor>林君浩</managingEditor><ttl>60</ttl><webMaster>林君浩</webMaster><item><title>数字金字塔</title><link>https://lin017835-pixel.github.io/lin017835.github.io/post/shu-zi-jin-zi-ta.html</link><description># 数字金字塔
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>林君浩</title><link>https://lin017835-pixel.github.io/lin017835.github.io</link><description>个人博客</description><copyright>林君浩</copyright><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://avatars.githubusercontent.com/u/358701160?v=4&amp;size=64</url><title>avatar</title><link>https://lin017835-pixel.github.io/lin017835.github.io</link></image><lastBuildDate>Mon, 30 Nov 2026 11:08:21 +0000</lastBuildDate><managingEditor>林君浩</managingEditor><ttl>60</ttl><webMaster>林君浩</webMaster><item><title>7-3 选择法排序</title><link>https://lin017835-pixel.github.io/lin017835.github.io/post/7-3%20-xuan-ze-fa-pai-xu.html</link><description># 选择法排序 🤔 
+## 实现方法
+```c
+#include &lt;stdio.h&gt;
+
+int main()
+{
+    int n, i, j, max, temp;
+    int a[10];
+
+    scanf('%d', &amp;n);
+    for (i = 0; i &lt; n; i++)
+        scanf('%d', &amp;a[i]);
+
+    for (i = 0; i &lt; n - 1; i++)      // 第 i 轮
+    {
+        max = i;                      // 先假设第 i 个就是最大的
+        for (j = i + 1; j &lt; n; j++)   // 往后找有没有更大的
+        {
+            if (a[j] &gt; a[max])
+                max = j;              // 记下更大数的下标
+        }
+        if (max != i)                 // 交换
+        {
+            temp = a[i];
+            a[i] = a[max];
+            a[max] = temp;
+        }
+    }
+
+    for (i = 0; i &lt; n; i++)
+    {
+        if (i &gt; 0)
+            printf(' ');              // 数字之间才加空格
+        printf('%d', a[i]);
+
+
+    }
+    return 0;
+}
+``` 
+#  总结技巧
+## 很可惜目前这题我还不会 :joy:。</description><guid isPermaLink="true">https://lin017835-pixel.github.io/lin017835.github.io/post/7-3%20-xuan-ze-fa-pai-xu.html</guid><pubDate>Mon, 30 Nov 2026 11:08:03 +0000</pubDate></item><item><title>数字金字塔</title><link>https://lin017835-pixel.github.io/lin017835.github.io/post/shu-zi-jin-zi-ta.html</link><description># 数字金字塔
 ## 实现代码
 ```c
 #include&lt;stdio.h&gt;
